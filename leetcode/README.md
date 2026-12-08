@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0864-image-overlap](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0864-image-overlap) |
 | [0909-stone-game](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0909-stone-game) |
 | [1062-partition-array-into-three-parts-with-equal-sum](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1062-partition-array-into-three-parts-with-equal-sum) |
+| [1206-corporate-flight-bookings](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1206-corporate-flight-bookings) |
 | [1222-remove-covered-intervals](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1222-remove-covered-intervals) |
 | [1234-number-of-paths-with-max-score](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1234-number-of-paths-with-max-score) |
 | [1240-stone-game-ii](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1240-stone-game-ii) |
@@ -345,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0724-find-pivot-index) |
+| [1206-corporate-flight-bookings](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1206-corporate-flight-bookings) |
 | [1240-stone-game-ii](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1240-stone-game-ii) |
 | [1603-running-sum-of-1d-array](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1603-running-sum-of-1d-array) |
 | [1725-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1725-number-of-sets-of-k-non-overlapping-line-segments) |
