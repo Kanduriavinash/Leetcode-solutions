@@ -290,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0009-palindrome-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0628-maximum-product-of-three-numbers) |
 | [0866-rectangle-overlap](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0866-rectangle-overlap) |
 | [0909-stone-game](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0909-stone-game) |
