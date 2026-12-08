@@ -7,7 +7,7 @@ class Solution(object):
         left=[]
         right=[]
         mid=[]
-        for i in range(1, len(arr)-1):
+        for i in range(1, len(arr)):
             left=arr[:i]
             if sum(left)==part:
                 for j in range(i+1,len(arr)):
