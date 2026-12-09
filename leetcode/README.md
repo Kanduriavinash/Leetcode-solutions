@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0560-subarray-sum-equals-k) |
@@ -347,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0724-find-pivot-index) |
 | [1206-corporate-flight-bookings](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1206-corporate-flight-bookings) |
