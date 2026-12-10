@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0287-find-the-duplicate-number) |
 | [0485-max-consecutive-ones](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0560-subarray-sum-equals-k) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0628-maximum-product-of-three-numbers) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0027-remove-element](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0027-remove-element) |
 | [0189-rotate-array](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0189-rotate-array) |
+| [0287-find-the-duplicate-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0287-find-the-duplicate-number) |
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3852-path-existence-queries-in-a-graph-ii](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/3852-path-existence-queries-in-a-graph-ii) |
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
@@ -210,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0287-find-the-duplicate-number) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1776-minimum-operations-to-reduce-x-to-zero) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/2418-minimum-sum-of-squared-difference) |
@@ -364,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0287-find-the-duplicate-number) |
 | [1487-cinema-seat-allocation](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1487-cinema-seat-allocation) |
 | [3375-kth-smallest-amount-with-single-denomination-combination](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/3375-kth-smallest-amount-with-single-denomination-combination) |
 | [3820-number-of-unique-xor-triplets-ii](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/3820-number-of-unique-xor-triplets-ii) |
@@ -534,4 +538,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0204-count-primes) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
