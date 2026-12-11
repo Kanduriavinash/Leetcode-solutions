@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0027-remove-element) |
+| [0041-first-missing-positive](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0041-first-missing-positive) |
 | [0189-rotate-array](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0217-contains-duplicate) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0041-first-missing-positive) |
 | [0217-contains-duplicate](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0442-find-all-duplicates-in-an-array) |
