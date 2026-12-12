@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0027-remove-element) |
 | [0041-first-missing-positive](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0041-first-missing-positive) |
 | [0066-plus-one](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0066-plus-one) |
+| [0074-search-a-2d-matrix](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0074-search-a-2d-matrix) |
 | [0189-rotate-array](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0217-contains-duplicate) |
@@ -217,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0074-search-a-2d-matrix) |
 | [0268-missing-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0287-find-the-duplicate-number) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -258,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0074-search-a-2d-matrix) |
 | [0864-image-overlap](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0864-image-overlap) |
 | [1234-number-of-paths-with-max-score](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1234-number-of-paths-with-max-score) |
 | [1386-shift-2d-grid](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1386-shift-2d-grid) |
