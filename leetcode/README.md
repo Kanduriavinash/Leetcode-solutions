@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0041-first-missing-positive) |
 | [0066-plus-one](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0074-search-a-2d-matrix) |
+| [0152-maximum-product-subarray](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0152-maximum-product-subarray) |
 | [0189-rotate-array](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0217-contains-duplicate) |
@@ -289,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0032-longest-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0115-distinct-subsequences) |
+| [0152-maximum-product-subarray](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0152-maximum-product-subarray) |
 | [0678-valid-parenthesis-string](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0678-valid-parenthesis-string) |
 | [0909-stone-game](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0909-stone-game) |
 | [0977-distinct-subsequences-ii](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0977-distinct-subsequences-ii) |
