@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0041-first-missing-positive](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0041-first-missing-positive) |
 | [0217-contains-duplicate](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0442-find-all-duplicates-in-an-array) |
 | [0523-continuous-subarray-sum](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0523-continuous-subarray-sum) |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0442-find-all-duplicates-in-an-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0628-maximum-product-of-three-numbers) |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0032-longest-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0344-reverse-string) |
 | [0678-valid-parenthesis-string](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0678-valid-parenthesis-string) |
 | [0886-score-of-parentheses](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0886-score-of-parentheses) |
