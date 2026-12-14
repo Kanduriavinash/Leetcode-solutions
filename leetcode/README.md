@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0027-remove-element) |
+| [0125-valid-palindrome](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0344-reverse-string) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0032-longest-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0115-distinct-subsequences) |
+| [0125-valid-palindrome](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0344-reverse-string) |
 | [0678-valid-parenthesis-string](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0678-valid-parenthesis-string) |
 | [0886-score-of-parentheses](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0886-score-of-parentheses) |
