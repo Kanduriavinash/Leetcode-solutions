@@ -348,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0204-count-primes) |
 | [0268-missing-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0268-missing-number) |
+| [0292-nim-game](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0292-nim-game) |
 | [0523-continuous-subarray-sum](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0628-maximum-product-of-three-numbers) |
 | [0866-rectangle-overlap](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0866-rectangle-overlap) |
@@ -479,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Game Theory
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0292-nim-game) |
 | [0909-stone-game](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0909-stone-game) |
 | [1240-stone-game-ii](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1240-stone-game-ii) |
 | [1522-stone-game-iii](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1522-stone-game-iii) |
@@ -488,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Minimax
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0292-nim-game) |
 | [1240-stone-game-ii](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1240-stone-game-ii) |
 | [1522-stone-game-iii](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1522-stone-game-iii) |
 | [1617-stone-game-iv](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1617-stone-game-iv) |
@@ -507,6 +510,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Nim Game
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0292-nim-game) |
 | [1617-stone-game-iv](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1617-stone-game-iv) |
 | [2156-stone-game-ix](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/2156-stone-game-ix) |
 ## Sprague–Grundy Theorem
@@ -606,4 +610,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0292-nim-game) |
 <!---LeetCode Topics End-->
