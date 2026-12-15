@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0027-remove-element](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0027-remove-element) |
 | [0125-valid-palindrome](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0125-valid-palindrome) |
+| [0151-reverse-words-in-a-string](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0344-reverse-string) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0058-length-of-last-word) |
 | [0115-distinct-subsequences](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0125-valid-palindrome) |
+| [0151-reverse-words-in-a-string](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0344-reverse-string) |
