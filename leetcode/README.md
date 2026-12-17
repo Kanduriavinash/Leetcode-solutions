@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0268-missing-number) |
+| [0290-word-pattern](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0290-word-pattern) |
 | [0387-first-unique-character-in-a-string](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0387-first-unique-character-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0442-find-all-duplicates-in-an-array) |
 | [0523-continuous-subarray-sum](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0523-continuous-subarray-sum) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0387-first-unique-character-in-a-string) |
 | [0541-reverse-string-ii](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0541-reverse-string-ii) |
