@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0013-roman-to-integer) |
 | [0041-first-missing-positive](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0041-first-missing-positive) |
 | [0205-isomorphic-strings](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0217-contains-duplicate) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -346,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0066-plus-one) |
 | [0189-rotate-array](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0204-count-primes) |
