@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0560-subarray-sum-equals-k) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0628-maximum-product-of-three-numbers) |
 | [0724-find-pivot-index](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0724-find-pivot-index) |
+| [0792-binary-search](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0792-binary-search) |
 | [0864-image-overlap](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0864-image-overlap) |
 | [0909-stone-game](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0909-stone-game) |
 | [1062-partition-array-into-three-parts-with-equal-sum](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1062-partition-array-into-three-parts-with-equal-sum) |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0074-search-a-2d-matrix) |
 | [0268-missing-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0287-find-the-duplicate-number) |
+| [0792-binary-search](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0792-binary-search) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1776-minimum-operations-to-reduce-x-to-zero](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1776-minimum-operations-to-reduce-x-to-zero) |
 | [2418-minimum-sum-of-squared-difference](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/2418-minimum-sum-of-squared-difference) |
