@@ -250,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0074-search-a-2d-matrix) |
 | [0268-missing-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0287-find-the-duplicate-number) |
@@ -356,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0066-plus-one) |
+| [0069-sqrtx](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0204-count-primes) |
 | [0268-missing-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0268-missing-number) |
@@ -629,4 +631,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0292-nim-game) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0069-sqrtx) |
 <!---LeetCode Topics End-->
