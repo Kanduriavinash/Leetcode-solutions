@@ -1,6 +1,6 @@
 int mySqrt(int x) {
-    int beg=0,end=x;
-    long long mid;
+    int beg=0,end=46341;
+    unsigned int mid;
     while(beg <= end){
         mid=beg+(end-beg)/2;
         if (mid*mid==x){
