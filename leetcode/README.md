@@ -253,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0074-search-a-2d-matrix) |
 | [0268-missing-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0287-find-the-duplicate-number) |
 | [0792-binary-search](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0792-binary-search) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -635,4 +636,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0069-sqrtx) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0278-first-bad-version) |
 <!---LeetCode Topics End-->
