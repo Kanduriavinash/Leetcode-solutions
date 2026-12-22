@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0001-two-sum) |
 | [0027-remove-element](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0041-first-missing-positive) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0013-roman-to-integer) |
 | [0041-first-missing-positive](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0041-first-missing-positive) |
 | [0205-isomorphic-strings](https://github.com/Kanduriavinash/Leetcode-solutions/tree/master/LeetCode/0205-isomorphic-strings) |
